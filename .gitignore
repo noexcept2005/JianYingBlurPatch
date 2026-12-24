@@ -1,0 +1,40 @@
+# Local build, research, recovery and vendor-derived work files
+.devtools/
+.research/
+build/
+backups/
+local/
+
+# Patch runtime files (never commit machine-specific state or caches)
+blur_owner.ini
+blur_action.ini
+blur_status.ini
+blur_range_state.json
+blur_patch_manifest.json
+blur_patch_restored_*.json
+blur_patch_backup/
+blur_cache/
+*.tmp
+*.blur-new
+
+# Compiled/vendor binaries and captures
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.pdb
+*.bin
+*.mp4
+*.log
+
+# Python, editors and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+*_temp.py
+*_temp.txt
